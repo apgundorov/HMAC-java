@@ -1,0 +1,6 @@
+{
+  "hmacAlg": "SHA256",
+  "secret": "eph0VasMElBek6K3rLABqbiXA+9IEMCPe1e5EOsOi2w=",
+  "listenPort": 8080,
+  "maxMsgSizeBytes": 1048576
+}
